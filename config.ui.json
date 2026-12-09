@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "title": "奇波图鉴捕获提示",
+  "description": "每种未完成的奇波只标记最近一处。尚未加载成个体的目标以兽群位置估算距离。",
+  "fields": [
+    {
+      "key": "range_m",
+      "type": "integer",
+      "label": "提示范围（米）",
+      "min": 50,
+      "max": 6000,
+      "step": 50,
+      "default": 1500
+    },
+    {
+      "key": "debug_log",
+      "type": "checkbox",
+      "label": "记录调试日志",
+      "default": false
+    }
+  ]
+}

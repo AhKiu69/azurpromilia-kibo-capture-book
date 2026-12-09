@@ -1,0 +1,17 @@
+# 蓝色星原 · 奇波图鉴捕获进度 | Azur Promilia — Kibo Capture Progress
+
+AzurLua mod for Azur Promilia (蓝色星原) · kibo.capturebook · v0.1.1
+
+显示当前大世界中客户端已知、可捕捉且图鉴捕获次数尚未满 5 次的奇波。每个物种显示范围内最近的一处，标记包含头像、名称、捕获进度和距离。例如 2/5 表示还差 3 次。距离前的「约」表示按怪群位置估算。默认范围 1500 米，可在管理器中调整。
+
+## 安装
+
+1. 从 [horizon8964 的 AzurLua Releases](https://github.com/horizon8964/AzurLua/releases) 安装加载器。
+2. 打开本仓库的 Releases，下载 kibo.capturebook-0.1.1.zip。
+3. 在 AzurLua 管理器选择「导入 Lua 模组」，导入 ZIP 后启用模组。
+
+## 致谢与免责声明
+
+加载器 AzurLua 由 [horizon8964](https://github.com/horizon8964/AzurLua) 开发。
+
+本模组是玩家独立维护的非官方项目，与游戏开发商、发行商及 AzurLua 作者无隶属或合作关系。游戏名称、角色与图标归各自权利人所有。请自行核对游戏用户协议与平台规则。游戏更新可能导致显示错误、崩溃或账号限制，使用前请备份配置。作者不保证兼容性或账号安全。
