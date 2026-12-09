@@ -23,6 +23,11 @@ AzurLua mod for Azur Promilia (蓝色星原) · kibo.capturebook · v0.1.1
 2. [下载 kibo.capturebook-0.1.1.zip](https://github.com/AhKiu69/azurpromilia-kibo-capture-book/releases/download/v0.1.1/kibo.capturebook-0.1.1.zip)。
 3. 在 AzurLua 管理器选择「导入 Lua 模组」，导入 ZIP 后启用模组。
 
+## 相关模组
+
+- [特殊奇波距离提示](https://github.com/AhKiu69/azurpromilia-kibo-hud-range) — 扩大异色、闪光和星彩奇波的提示范围，显示客户端已知目标的方向与距离。
+- [宝箱距离提示](https://github.com/AhKiu69/azurpromilia-treasure-chest-hud) — 在大世界显示已知且尚未完成的宝箱，标出方向和距离。
+
 ## 致谢
 
 加载器 AzurLua 由 [horizon8964](https://github.com/horizon8964/AzurLua) 开发。
