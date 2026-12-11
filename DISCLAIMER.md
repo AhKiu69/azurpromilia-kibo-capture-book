@@ -14,7 +14,7 @@
 
 ## 担保、责任与许可
 
-作者按现状提供本模组，无法保证提示准确、运行稳定、后续版本兼容或账号安全。在适用法律允许的范围内，作者及维护者对使用或无法使用本模组所致的账号、数据和其他损失免责。依法必须承担的责任仍然适用。源码的使用、修改和分发依照本仓库的 [MIT 许可证](LICENSE)。
+作者按现状提供本模组，无法保证提示准确、运行稳定、后续版本兼容或账号安全。在适用法律允许的范围内，作者及维护者对使用或无法使用本模组所致的账号、数据和其他损失免责。依法必须承担的责任仍然适用。源码的使用、修改和分发依照本仓库的 [PolyForm Noncommercial 1.0.0](LICENSE)。
 
 ## English
 
@@ -22,4 +22,4 @@ This community-made AzurLua mod for Azur Promilia is intended for research and t
 
 Using a mod may lead to account restrictions or bans. Changes to the game, loader or other mods may cause incorrect markers, crashes or launch failures. Installation, updates or removal can affect saves and local settings. Back up important files and review applicable law and the game and platform rules before enabling the mod.
 
-The maintainers provide the mod as is, without guarantees about accuracy, compatibility, availability or account safety. Liability for losses is limited only as permitted by applicable law. The [MIT license](LICENSE) governs the source code.
+The maintainers provide the mod as is, without guarantees about accuracy, compatibility, availability or account safety. Liability for losses is limited only as permitted by applicable law. The [PolyForm Noncommercial 1.0.0](LICENSE) governs the source code.

@@ -11,9 +11,9 @@
 >
 > Unofficial community mod. Use at your own risk. [完整免责声明 / Full disclaimer](DISCLAIMER.md)
 
-**[直接下载模组 ZIP · v0.1.1](https://github.com/AhKiu69/azurpromilia-kibo-capture-book/releases/download/v0.1.1/kibo.capturebook-0.1.1.zip)**
+**[直接下载模组 ZIP · v0.1.2](https://github.com/AhKiu69/azurpromilia-kibo-capture-book/releases/download/v0.1.2/kibo.capturebook-0.1.2.zip)**
 
-AzurLua mod for Azur Promilia (蓝色星原) · kibo.capturebook · v0.1.1
+AzurLua mod for Azur Promilia (蓝色星原) · kibo.capturebook · v0.1.2
 
 显示当前大世界中客户端已知、可捕捉且图鉴捕获次数尚未满 5 次的奇波。每个物种显示范围内最近的一处，标记包含头像、名称、捕获进度和距离。例如 2/5 表示还差 3 次。距离前的「约」表示按怪群位置估算。默认范围 1500 米，可在管理器中调整。
 
@@ -24,7 +24,7 @@ AzurLua mod for Azur Promilia (蓝色星原) · kibo.capturebook · v0.1.1
 ## 安装
 
 1. 从 [horizon8964 的 AzurLua Releases](https://github.com/horizon8964/AzurLua/releases) 安装加载器。
-2. [下载 kibo.capturebook-0.1.1.zip](https://github.com/AhKiu69/azurpromilia-kibo-capture-book/releases/download/v0.1.1/kibo.capturebook-0.1.1.zip)。
+2. [下载 kibo.capturebook-0.1.2.zip](https://github.com/AhKiu69/azurpromilia-kibo-capture-book/releases/download/v0.1.2/kibo.capturebook-0.1.2.zip)。
 3. 在 AzurLua 管理器选择「导入 Lua 模组」，导入 ZIP 后启用模组。
 
 ## 相关模组
@@ -35,3 +35,7 @@ AzurLua mod for Azur Promilia (蓝色星原) · kibo.capturebook · v0.1.1
 ## 致谢
 
 加载器 AzurLua 由 [horizon8964](https://github.com/horizon8964/AzurLua) 开发。
+
+## 许可
+
+自 v0.1.2 起，本模组采用 [PolyForm Noncommercial 1.0.0](LICENSE)。个人娱乐、学习及其他符合许可的非商业用途可使用、修改和分享。分发时请保留许可条款或其链接，并附上 [版权声明](NOTICE.txt)。商业销售需另行取得授权。此前已按 MIT 发布的副本继续适用其原许可。
